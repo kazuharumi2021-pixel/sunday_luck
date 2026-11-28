@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#10256e">
   <title>SUNDAY LUCK</title>
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css?v=4.0.0">
+  <link rel="stylesheet" href="style.css?v=4.1.0">
 </head>
 <body>
   <header class="hero">
@@ -23,6 +23,7 @@
         <div><h2>今週の候補</h2><p id="weekLabel" class="muted"></p></div>
         <button id="drawAll" class="primary compact" type="button">全て抽選</button>
       </div>
+      <div id="modeCard" class="mode-card"></div>
       <div id="budgetBar" class="summary-bar"></div>
       <h3>数字選択式宝くじ</h3>
       <div id="numberGames" class="cards"></div>
@@ -42,6 +43,8 @@
       <div class="section-head"><h2>成績</h2><div class="segment"><button data-period="month" class="on">月別</button><button data-period="year">年間</button><button data-period="all">全期間</button></div></div>
       <div id="periodNav" class="period-nav"></div>
       <div id="statsSummary" class="stats-grid"></div>
+      <h3>抽選方式別成績</h3>
+      <div id="modeStats"></div>
       <h3>商品別成績</h3>
       <div id="productStats"></div>
       <h3>月別一覧</h3>
@@ -63,7 +66,7 @@
       </div>
       <div class="panel">
         <h3>アプリ更新</h3>
-        <p>現在のバージョン：v4.0.0</p>
+        <p>現在のバージョン：v4.1.0</p>
         <button id="updateApp" class="primary full" type="button">アプリを最新版へ更新</button>
         <p id="updateMessage" class="message" aria-live="polite"></p>
       </div>
@@ -83,6 +86,6 @@
     <div id="guideContent"></div>
   </dialog>
 
-  <script src="app.js?v=4.0.0"></script>
+  <script src="app.js?v=4.1.0"></script>
 </body>
 </html>
