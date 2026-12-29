@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:52:07.741626+09:00",
+  "updated": "2026-12-30T05:18:07.915317+09:00",
   "loto7": [
     {
       "draw": 702,
@@ -1228,6 +1228,24 @@
         "box": 0
       },
       "source": "SMBC"
+    },
+    {
+      "draw": 7146,
+      "date": "2026-12-29",
+      "main": [
+        8,
+        7,
+        6,
+        6
+      ],
+      "bonus": [],
+      "prizes": {
+        "setStraight": 0,
+        "setBox": 0,
+        "straight": 0,
+        "box": 0
+      },
+      "source": "SMBC"
     }
   ],
   "n3": [
@@ -1878,6 +1896,24 @@
         "mini": 0
       },
       "source": "SMBC"
+    },
+    {
+      "draw": 7146,
+      "date": "2026-12-29",
+      "main": [
+        1,
+        1,
+        5
+      ],
+      "bonus": [],
+      "prizes": {
+        "setStraight": 0,
+        "setBox": 0,
+        "straight": 0,
+        "box": 0,
+        "mini": 0
+      },
+      "source": "SMBC"
     }
   ],
   "mini": [
@@ -2040,6 +2076,27 @@
       ],
       "bonus": [
         20
+      ],
+      "prizes": {
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      },
+      "source": "SMBC"
+    },
+    {
+      "draw": 1419,
+      "date": "2026-12-29",
+      "main": [
+        2,
+        18,
+        21,
+        24,
+        28
+      ],
+      "bonus": [
+        19
       ],
       "prizes": {
         "1": 0,
